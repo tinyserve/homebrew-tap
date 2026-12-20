@@ -1,9 +1,9 @@
 class Tinyserve < Formula
   desc "Local host manager for a single Mac mini running small Docker services"
   homepage "https://github.com/tinyserve/tinyserve"
-  url "https://github.com/tinyserve/tinyserve/releases/download/v0.1.27/tinyserve_0.1.27_darwin_arm64.tar.gz"
-  sha256 "58e2bb7c62f743a31a3e922824bc960f06c773c9eddf40e997cba16803fc77cc"
-  version "0.1.27"
+  url "https://github.com/tinyserve/tinyserve/releases/download/v0.1.28/tinyserve_0.1.28_darwin_arm64.tar.gz"
+  sha256 "a42108c75daabf0011d11eff9307e4130c42f105979677146f844c8ed043c619"
+  version "0.1.28"
 
   def install
     bin.install "tinyserve"
